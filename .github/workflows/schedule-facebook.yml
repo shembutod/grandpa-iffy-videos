@@ -3,7 +3,7 @@ name: Schedule Facebook posts
 on:
   push:
     branches: [main]
-    paths: ["lolo-pilyo/queue.json", "lolo-pilyo/comics/**", "posting/config.json", "posting/schedule_facebook.py"]
+    paths: ["lolo-pilyo/queue.json", "lolo-pilyo/comics/**", "posting/config.json", "posting/schedule_facebook.py", ".github/workflows/schedule-facebook.yml"]
   schedule:
     - cron: "17 8,14 * * *" # 4:17 pm and 10:17 pm in Perth, a backup for the runs above
   workflow_dispatch:
@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: schedule-facebook
+  group: facebook-poster
   cancel-in-progress: false
 
 jobs:
