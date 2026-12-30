@@ -1,7 +1,6 @@
 {
  "posts": [
   {"slot": "2026-12-31 05:00", "folder": "ang-hindi-lumingon", "title": "Ang Hindi Lumingon"},
-  {"slot": "2026-12-31 13:00", "folder": "bahay-na-bato", "title": "Bahay na Bato"},
-  {"slot": "2026-12-31 21:00", "folder": "talon-talon-sa-2027", "title": "Talon-talon sa 2027"}
+  {"slot": "2026-12-31 13:00", "folder": "bahay-na-bato", "title": "Bahay na Bato"}
  ]
 }
