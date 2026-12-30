@@ -1,0 +1,46 @@
+# Content log: never repeat a concept
+A concept is the pain or the joke itself, not the wording. "I must be strong" and "I am tired of being strong" are the SAME concept. Photos and Reels share this list.
+
+## Used or already in the photo queue
+- 2026-12-31 photo: feeling forgotten
+- 2027-01-01 photo: the storm did not stop
+- 2027-01-02 photo: worrying at 3 a.m. (joke)
+- 2027-01-03 photo: people see what is different
+- 2027-01-04 photo: not knowing where life is going
+- 2027-01-05 photo: too ashamed to come back to God
+- 2027-01-06 photo: did not really forgive (joke)
+- 2027-01-07 photo: working far from the children
+- 2027-01-08 photo: nurse nobody cares for
+- 2027-01-09 photo: praying "from Monday" (joke)
+- 2027-01-10 photo: closing the shop
+- 2027-01-11 photo: starting again
+- 2027-01-12 photo: hiding a smile
+- 2027-01-13 photo: snooze instead of prayer (joke)
+
+## Reserved for Reels (do not use for photos)
+- tired of being strong
+- cheated on
+- poor, gave the food to the child
+- exhausted father
+- does not know what to do
+- afraid of the test results
+- failure in his father's eyes
+- worthless, homeless
+- no one remembers the birthday
+- orphan at bedtime
+- street sweeper ashamed at the reunion
+- lost my mom, nobody asks if I ate
+- lost my child, muddy shoes
+- voicemail of someone who died
+- lost everything in a fire
+- empty nursery
+- walking because we have no car
+- no savings, coins and school shoes
+- betrayed by the best friend
+- laughed at in the group chat
+- one month to live
+- sick for three days, nobody came
+
+## Free ideas for new photos (move a line up when it is used)
+Serious: single mother eating last; caregiver of a parent with dementia; prayed for years without an answer; envy of a friend's happy pictures; first night alone after a divorce; prisoner's mother; scars after surgery; stutter, afraid to speak; student eating lunch alone; retired and feeling useless; the letter never sent to a brother; adopted and wondering why; farmer after a bad harvest; new country, no friends; father who cannot say "I love you"; wearing the same shoes for years; teacher who feels nobody listens; praying in a parked car; hearing loss and laughing along; empty chair at New Year.
+Funny: "I'm listening, Lord" with both earphones in; pressing the lift button ten times while praying for patience; asleep on page one of the Bible; asking for a sign under a huge sign; "bless this food" with half of it eaten; "I'll be five minutes"; giving God directions like a map app; humble post about being humble; closing the eyes in prayer and planning dinner; "one last snack" at midnight.
