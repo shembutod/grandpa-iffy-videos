@@ -16,10 +16,10 @@ A concept is the pain or the joke itself, not the wording. "I must be strong" an
 - 2027-01-11 photo: starting again
 - 2027-01-12 photo: hiding a smile
 - 2027-01-13 photo: snooze instead of prayer (joke)
+- 2026-12-30 Reel: cheated on. Person: young woman, long dark hair, purple sweater (cast 2, number 5, changed to a sad face). Room: bedroom at 10:50 pm, rain, bedside lamp, wedding photo, his ironed shirt with lipstick, ring. Order: her face very close, his face, whole room, shirt collar, both, his face, ring, both close. Jesus: low in front of her on the right, at the end beside her with his open marked palm. Thumbnail: she is left and higher, he is right and lower, strip at the bottom.
 
 ## Reserved for Reels (do not use for photos)
 - tired of being strong
-- cheated on
 - poor, gave the food to the child
 - exhausted father
 - does not know what to do
