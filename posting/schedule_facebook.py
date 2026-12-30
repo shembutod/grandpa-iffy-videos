@@ -31,6 +31,9 @@ def graph(method, path, token, **params):
 
 
 def page_token(page_id, token):
+    me = graph("GET", "me", token, fields="id,name")
+    if me["id"] == page_id:  # the secret already is this Page's own token
+        return me["name"], token
     page = graph("GET", page_id, token, fields="name,access_token")
     if not page.get("access_token"):
         raise RuntimeError(f"The token has no access to page {page_id}")
