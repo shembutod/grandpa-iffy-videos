@@ -1,7 +1,7 @@
 """Hand queued picture posts to Facebook, which publishes them at the exact time. Standard library only.
 
 python3 posting/schedule_facebook.py          schedule, replace and cancel posts
-python3 posting/schedule_facebook.py --check  only test the token; posts nothing
+python3 posting/schedule_facebook.py --check  only test the token; posts nothing (also when every page is off)
 """
 import datetime as dt, hashlib, json, os, pathlib, re, sys, urllib.error, urllib.parse, urllib.request
 
@@ -112,7 +112,7 @@ def save(record):
 def main():
     token = os.environ.get("FACEBOOK_TOKEN", "").strip()
     config = json.loads((ROOT / "posting/config.json").read_text())
-    check = "--check" in sys.argv
+    check = "--check" in sys.argv or (bool(token) and not any(v["enabled"] for v in config.values()))
     active = {k: v for k, v in config.items() if check or v["enabled"]}
     if not active:
         return print("Every page is switched off. Nothing to do.")
@@ -121,7 +121,7 @@ def main():
     if check:
         info = graph("GET", "debug_token", token, input_token=token)["data"]
         end = info.get("expires_at", 0)
-        print("Token expires:", dt.datetime.fromtimestamp(end, PERTH).strftime("%Y-%m-%d") if end else "never")
+        print("::notice::Token expires:", dt.datetime.fromtimestamp(end, PERTH).strftime("%Y-%m-%d") if end else "never")
         need = {"pages_manage_posts", "pages_read_engagement", "pages_show_list"} - set(info.get("scopes", []))
         if need:
             problems.append(f"Missing permissions: {', '.join(sorted(need))}")
@@ -130,7 +130,7 @@ def main():
     for name, page in active.items():
         try:
             if check:
-                print("Page found:", page_token(page["page_id"], token)[0])
+                print("::notice::Page found:", page_token(page["page_id"], token)[0])
             else:
                 run_page(name, page, token, record, now)
         except Exception as e:
