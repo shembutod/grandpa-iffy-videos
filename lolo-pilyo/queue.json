@@ -5,6 +5,9 @@
   {"slot": "2026-12-31 18:00", "folder": "bahay-na-bato", "title": "Bahay na Bato"},
   {"slot": "2027-01-01 05:00", "folder": "itinanim-at-ininom", "title": "Itinanim at Ininom"},
   {"slot": "2027-01-01 11:00", "folder": "walang-ambag", "title": "Walang Ambag"},
-  {"slot": "2027-01-01 18:00", "folder": "aanhin-pa-ang-damo", "title": "Aanhin Pa ang Damo"}
+  {"slot": "2027-01-01 18:00", "folder": "aanhin-pa-ang-damo", "title": "Aanhin Pa ang Damo"},
+  {"slot": "2027-01-02 05:00", "folder": "parang-gulong", "title": "Parang Gulong"},
+  {"slot": "2027-01-02 11:00", "folder": "walang-load", "title": "Walang Load"},
+  {"slot": "2027-01-02 18:00", "folder": "huli-ka", "title": "Huli Ka!"}
  ]
 }

@@ -7,3 +7,6 @@ date | title | the four lines | punchline idea | costume
 2027-01-01 | Itinanim at Ininom | Kung ano ang itinanim / siya ring aanihin. / Kung ano ang ininom / siya ring isusuka! | New Year drinking, throwing up what you drank | hardinero
 2027-01-01 | Walang Ambag | Pag may tiyaga / may nilaga. / Pag walang ambag / walang pabalot! | party guest who did not chip in gets no takeaway food | kusinero
 2027-01-01 | Aanhin Pa ang Damo | Aanhin pa ang damo / kung patay na ang kabayo? / Aanhin pa ang kama / kung tulog na si misis! | wife already asleep, double meaning | kutsero
+2027-01-02 | Parang Gulong | Ang buhay ay parang gulong: / minsan nasa ibabaw, / minsan nasa ilalim. / Ang bilbil ko, laging nasa gitna! | after-holiday belly is always in the middle (spare tyre) | vulcanizer
+2027-01-02 | Walang Load | Ang taong nagigipit / sa patalim kumakapit. / Ang taong walang load / sa wifi ng kapitbahay! | no load, hanging on to the neighbour's wifi | guard (sikyu)
+2027-01-02 | Huli Ka! | Ang isda'y nahuhuli / sa sariling bibig. / Ang mister, nahuhuli / sa lipstick sa kuwelyo! | husband caught by lipstick on his collar | seaman
