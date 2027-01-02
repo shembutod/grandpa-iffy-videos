@@ -8,6 +8,9 @@
   {"slot": "2027-01-01 18:00", "folder": "aanhin-pa-ang-damo", "title": "Aanhin Pa ang Damo"},
   {"slot": "2027-01-02 05:00", "folder": "parang-gulong", "title": "Parang Gulong"},
   {"slot": "2027-01-02 11:00", "folder": "walang-load", "title": "Walang Load"},
-  {"slot": "2027-01-02 18:00", "folder": "huli-ka", "title": "Huli Ka!"}
+  {"slot": "2027-01-02 18:00", "folder": "huli-ka", "title": "Huli Ka!"},
+  {"slot": "2027-01-03 05:00", "folder": "liwanag", "title": "Liwanag"},
+  {"slot": "2027-01-03 11:00", "folder": "sakit-ng-ngipin", "title": "Sakit ng Ngipin"},
+  {"slot": "2027-01-03 18:00", "folder": "bumalik-siya", "title": "Bumalik Siya"}
  ]
 }
